@@ -77,13 +77,7 @@ Project-tcs/
 │   ├── train.csv                   # Training dataset
 │   └── forecast_results.csv        # Generated forecast results
 │
-├── 📁 docs/
-│   └── (documentation files)       # Project documentation
-│
-├── 📁 scripts/
-│   └── (utility scripts)           # Additional utility scripts
-│
-├── 📄 requirements.txt             # Python dependencies
+├──  requirements.txt             # Python dependencies
 ├── 📄 .gitignore                   # Git ignore rules
 ├── 📄 README.md                    # Project documentation
 └── 📄 LICENSE                      # Project license
