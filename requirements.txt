@@ -1,0 +1,23 @@
+# TCS ION Forecasting System Requirements
+# Core data science libraries
+pandas==2.3.2
+numpy==2.3.2
+matplotlib==3.10.6
+
+# Statistical modeling and time series analysis
+statsmodels==0.14.5
+scikit-learn==1.7.1
+
+# Jupyter notebook for interactive development
+jupyter==1.1.1
+notebook==7.3.2
+jupyter-client==8.6.3
+jupyter-core==5.8.1
+matplotlib-inline==0.1.7
+
+# Additional utilities
+python-dateutil==2.9.0
+pytz==2024.2
+
+# Optional: For enhanced data visualization
+seaborn==0.13.2
